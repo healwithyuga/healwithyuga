@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Heal with Yuga</title>
+<meta name="claude:search" content="A one-page website for Heal with Yuga, a private online therapy practice run by a registered Clinical Psychologist in Malaysia. Visitors read about her, see session rates, how online therapy works, workshops and an FAQ, then book a session on an online booking calendar or message her on WhatsApp. Calm sage green and white design with her logo and photos, like a therapist's landing page or link-in-bio site.">
+<meta name="description" content="Private online therapy in English and Tamil with Yugandre Tamilmaran, Registered Clinical Psychologist in Malaysia. Book on WhatsApp.">
+<link rel="icon" type="image/png" href="img/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g:#2F5D50;--gd:#1F3F36;--mint:#F2F7F4;--sage:#DCEBE3;--line:#E3ECE8;--ink:#1F2A27;--soft:#3A4743;--mute:#4A5753}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.o{font-family:Outfit,system-ui,sans-serif;font-weight:600}
+h1,h2,h3,p{margin:0}
+a{color:var(--g)}a:hover{color:var(--gd)}
+a:focus-visible,summary:focus-visible{outline:3px solid #7FB79F;outline-offset:3px;border-radius:8px}
+img{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+section .wrap{padding-top:clamp(56px,9vw,96px);padding-bottom:clamp(56px,9vw,96px)}
+.mint{background:var(--mint)}
+.kick{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--g);margin-bottom:12px}
+h2{font-size:clamp(30px,5.4vw,40px);line-height:1.15;margin-bottom:16px}
+.lead{color:var(--soft);max-width:680px;margin-bottom:36px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 26px;border-radius:999px;font-weight:600;text-decoration:none;background:var(--g);color:#fff}
+.btn:hover{background:var(--gd);color:#fff}
+.btn.ghost{background:transparent;color:var(--g);border:1.5px solid var(--g)}
+.btn.ghost:hover{background:var(--g);color:#fff}
+.btn.light{background:#fff;color:var(--g)}
+.ret{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;margin-top:40px;background:var(--mint);border-radius:20px;padding:24px 26px}
+.ret h3{font-size:20px;margin-bottom:4px}
+.ret p{font-size:15px;color:var(--mute);max-width:560px}
+.paths{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;max-width:720px;margin:0 auto 28px;text-align:left}
+.path{background:#fff;border:1px solid var(--sage);border-radius:20px;padding:24px 26px;display:flex;flex-direction:column;gap:10px}
+.path h3{font-size:20px}
+.path p{font-size:15px;color:var(--mute);flex:1}
+.path .btn{align-self:flex-start}
+.wa{width:20px;height:20px;flex:none}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+.brand img{width:44px;height:auto}
+.brand span{font-family:Outfit,sans-serif;font-size:19px;font-weight:600;white-space:nowrap}
+.brand em{font-style:normal;font-family:'Dancing Script',cursive;font-size:25px;color:var(--g)}
+nav{display:flex;gap:4px 22px;font-size:15px;font-weight:500}
+nav a{text-decoration:none;color:var(--ink);padding:8px 0}
+.bar .btn{min-height:44px;padding:10px 20px;font-size:15px}
+@media(max-width:980px){nav{display:none}}
+@media(max-width:420px){.bar .btn{padding:10px 14px}.brand span{font-size:17px}.brand em{font-size:22px}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:center}
+.hero h1{font-size:clamp(36px,6.4vw,56px);line-height:1.08;margin-bottom:20px}
+.hero p.intro{font-size:clamp(17px,2.2vw,19px);color:var(--soft);max-width:580px;margin-bottom:28px}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.hero figure{margin:0;justify-self:center}
+.hero figure img{width:280px;height:280px;object-fit:cover;object-position:center;border-radius:50%;border:6px solid #fff;box-shadow:0 6px 20px rgba(31,42,39,.12);background:var(--sage)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px;font-size:14px;color:var(--mute)}
+.chips span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+@media(max-width:820px){
+ .hero{grid-template-columns:1fr;gap:28px}
+ .hero figure{order:-1}
+ .hero figure img{width:180px;height:180px;border-width:5px}
+}
+
+/* about */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px}
+.two p+p{margin-top:14px}
+.creds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.card{border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{font-size:18px;margin-bottom:6px}
+.card p{font-size:15px;color:var(--mute)}
+.creds .wide{grid-column:1/-1;background:var(--mint);border:0}
+.creds .wide p{color:var(--soft)}
+@media(max-width:820px){.two{grid-template-columns:1fr;gap:32px}}
+@media(max-width:480px){.creds{grid-template-columns:1fr}}
+
+/* prices */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.price{background:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px}
+.price h3{font-size:21px}
+.price .amt{font-family:Outfit,sans-serif;font-size:44px;font-weight:600;color:var(--g);line-height:1.1}
+.price p{font-size:15px;color:var(--mute)}
+.price.pk{background:var(--g);color:#fff}
+.price.pk .amt{color:#fff}
+.price.pk p{color:var(--sage)}
+.note{margin-top:22px;font-size:14px;color:var(--mute)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px;counter-reset:s}
+.steps div::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:999px;background:var(--sage);color:var(--g);font:600 20px Outfit,sans-serif;margin-bottom:12px}
+.steps h3{font-size:20px;margin-bottom:6px}
+.steps p{font-size:15px;color:var(--mute)}
+
+/* techniques */
+.tech{background:#fff;border-radius:20px;padding:26px}
+.tech h3{font-size:20px;margin-bottom:6px}
+.tech p{font-size:15px;color:var(--mute)}
+
+/* workshops */
+.ws{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:48px;align-items:start}
+.ws .list{display:flex;flex-direction:column;gap:14px}
+@media(max-width:820px){.ws{grid-template-columns:1fr;gap:28px}}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 12px;margin:40px auto 0;max-width:1200px;scrollbar-width:thin}
+.gal figure{margin:0;flex:0 0 min(78vw,340px);scroll-snap-align:start}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:16px;background:var(--sage)}
+.gal figcaption{margin-top:8px;font-size:14px;color:var(--mute)}
+.galnav{display:flex;gap:10px;justify-content:flex-end;max-width:1200px;margin:0 auto;padding:0 20px}
+.galnav button{width:44px;height:44px;border-radius:999px;border:1.5px solid var(--g);background:#fff;color:var(--g);font-size:20px;cursor:pointer}
+.galnav button:hover{background:var(--g);color:#fff}
+@media(min-width:1100px){.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}.galnav{display:none}}
+
+/* self-help */
+.dark{background:var(--g);color:#fff}
+.dark .kick{color:#BFDCCB}
+.res{background:#fff;color:var(--ink);border-radius:20px;padding:30px}
+.res .tag{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--g);margin-bottom:8px}
+.res h3{font-size:26px;margin-bottom:8px}
+.res p{font-size:15px;color:var(--mute);margin-bottom:18px}
+.res a{font-weight:600}
+
+/* faq */
+.faq{max-width:860px}
+details{border:1px solid var(--line);border-radius:14px;padding:18px 22px}
+details+details{margin-top:12px}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font-weight:600;font-size:18px;min-height:28px}
+summary::-webkit-details-marker{display:none}
+summary span{color:var(--g);font-size:24px;line-height:1;transition:transform .2s}
+details[open] summary span{transform:rotate(45deg)}
+details p{margin-top:12px;font-size:15px;color:var(--mute)}
+
+/* book */
+.book{text-align:center;max-width:860px}
+.book>img{width:150px;height:auto;margin:0 auto 24px}
+.book .row{justify-content:center}
+
+footer{background:var(--ink);color:#C9D6D0;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;padding-top:36px;padding-bottom:36px}
+footer b{color:#fff}
+
+/* mobile booking bar */
+.stick{display:none}
+@media(max-width:820px){
+ .stick{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:20;box-shadow:0 8px 24px rgba(31,42,39,.25)}
+ body{padding-bottom:76px}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap bar">
+<a class="brand" href="#top"><img src="img/logo-mark.png" alt="" width="44" height="40"><span>Heal with <em>Yuga</em></span></a>
+<nav aria-label="Main">
+<a href="#about">About</a><a href="#services">Services</a><a href="#how">How it works</a><a href="#techniques">Techniques</a><a href="#workshops">Workshops</a><a href="#resources">Self-help</a><a href="#faq">FAQ</a>
+</nav>
+<a class="btn" data-booking href="https://calendar.app.google/7TWaPa1zjSoD8kxPA">Book a session</a>
+</div>
+</header>
+
+<main>
+<section id="top" class="mint">
+<div class="wrap hero">
+<div>
+<p class="kick">Heal • Grow • Thrive</p>
+<h1>A calm, safe space to talk. Online, wherever you are.</h1>
+<p class="intro">I am Yuga, a registered Clinical Psychologist in Malaysia. I offer private online therapy in English and Tamil. Together we work through what feels heavy, one step at a time.</p>
+<div class="row">
+<a class="btn" data-booking href="https://calendar.app.google/7TWaPa1zjSoD8kxPA">Book a session</a>
+<a class="btn ghost" href="https://wa.me/601110803072?text=Hi%20Yuga%2C%20I%20have%20a%20question%20before%20I%20book.">Questions? Message me</a>
+</div>
+<div class="chips" aria-label="At a glance"><span>Google Meet</span><span>English and Tamil</span><span>About 60 minutes</span></div>
+</div>
+<figure><img src="img/yuga-round.jpg" alt="Yugandre Tamilmaran, Clinical Psychologist, in a black blazer, smiling" width="600" height="600"></figure>
+</div>
+</section>
+
+<section id="about">
+<div class="wrap two">
+<div>
+<p class="kick">About me</p>
+<h2>Hi, I'm Yugandre. Most people call me Yuga.</h2>
+<p style="color:var(--soft)">I am a Clinical Psychologist and an academic. I teach psychology at Curtin University Malaysia in Miri. I have worked in clinics, autism and special needs therapy, and community mental health.</p>
+<p style="color:var(--soft)">I believe therapy should feel warm and human. You do not need to have the right words. We start where you are.</p>
+</div>
+<div class="creds">
+<div class="card"><h3>Registered Clinical Psychologist</h3><p>MAHPC (CP) 00896</p></div>
+<div class="card"><h3>Master of Clinical Psychology</h3><p>University of Cyberjaya</p></div>
+<div class="card"><h3>BA in Psychology</h3><p>INTI International College Subang with Southern New Hampshire University, USA</p></div>
+<div class="card"><h3>Associate Teaching Fellow</h3><p>Curtin University Malaysia, Miri</p></div>
+<div class="card wide"><p><b style="color:var(--ink)">Languages:</b> English, Tamil and Bahasa Malaysia. <b style="color:var(--ink)">Community:</b> founded ARTBOW, a youth-led organisation, and a long-time PKAM volunteer.</p></div>
+</div>
+</div>
+</section>
+
+<section id="services" class="mint">
+<div class="wrap">
+<p class="kick">Services and rates</p>
+<h2>Online therapy for adults and students</h2>
+<p class="lead">Each session is about 60 minutes on Google Meet. Sessions are in English or Tamil. Your first session is always an intake interview, so we can understand your needs. The rates below are introductory and will change in January 2027.</p>
+<div class="grid">
+<div class="price"><h3>Adult session</h3><p class="amt">RM150</p><p>Per 60-minute session. Introductory rate.</p></div>
+<div class="price"><h3>Student session</h3><p class="amt">RM100</p><p>Per 60-minute session. Valid student ID needed.</p></div>
+<div class="price pk"><h3>Adult 5-session package</h3><p class="amt">RM700</p><p>Save RM50. Most clients work in blocks of five. We add more sessions if needed.</p></div>
+<div class="price pk"><h3>Student 5-session package</h3><p class="amt">RM450</p><p>Save RM50. Valid student ID needed.</p></div>
+</div>
+<p class="note"><b style="color:var(--g)">Prices will change in January 2027.</b> These introductory rates apply until then.</p>
+</div>
+</section>
+
+<section id="how">
+<div class="wrap">
+<p class="kick">How online therapy works</p>
+<h2 style="margin-bottom:36px">Four simple steps</h2>
+<div class="steps">
+<div><h3>Pick a time</h3><p>Choose a free slot on my booking calendar. Your first session is an intake session.</p></div>
+<div><h3>Pay to confirm</h3><p>I will send you the payment details on WhatsApp after you book. Pay by bank transfer within 24 hours. Unpaid slots are released.</p></div>
+<div><h3>Get your link</h3><p>Once I see your payment, you get the Google Meet link by email. You will also receive a consent form to read and sign.</p></div>
+<div><h3>Meet and keep going</h3><p>We meet on Google Meet from a quiet, private space. Book your next sessions the same way.</p></div>
+</div>
+<div class="ret">
+<div><h3>Not sure yet?</h3><p>If you have a question before you book, send me a WhatsApp message at 011-1080 3072.</p></div>
+<a class="btn ghost" href="https://wa.me/601110803072?text=Hi%20Yuga%2C%20I%20have%20a%20question%20before%20I%20book.">Message me on WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section id="techniques" class="mint">
+<div class="wrap">
+<p class="kick">Common techniques</p>
+<h2>Evidence-based tools, shaped around you</h2>
+<p class="lead">Every person is different. These are some approaches we may use in our sessions.</p>
+<div class="grid">
+<div class="tech"><h3>Cognitive Behavioural Therapy</h3><p>Notice unhelpful thoughts and patterns. Then build new, kinder ways to respond.</p></div>
+<div class="tech"><h3>Relaxation training</h3><p>Breathing, progressive muscle relaxation and guided imagery to calm the body.</p></div>
+<div class="tech"><h3>Mindfulness</h3><p>Stay with the present moment. Learn to notice feelings without being swept away.</p></div>
+<div class="tech"><h3>Psychoeducation</h3><p>Understand what is happening in your mind and body. Knowing why often eases the fear.</p></div>
+<div class="tech"><h3>Problem-solving skills</h3><p>Break big worries into small, clear steps you can act on.</p></div>
+<div class="tech"><h3>Supportive counselling</h3><p>A safe place to be heard, without judgement, at your own pace.</p></div>
+</div>
+</div>
+</section>
+
+<section id="workshops">
+<div class="wrap ws" style="padding-bottom:0">
+<div>
+<p class="kick">Workshops and talks</p>
+<h2>Mental health sessions for your group</h2>
+<p style="color:var(--soft);margin-bottom:26px">I run interactive, activity-based workshops and talks. Each one is planned around your audience and goals.</p>
+<a class="btn" href="https://wa.me/601110803072?text=Hi%20Yuga%2C%20I%20would%20like%20to%20ask%20about%20a%20workshop%20or%20talk%20for%20my%20group.">Enquire about a workshop</a>
+</div>
+<div class="list">
+<div class="card"><h3>Workplaces</h3><p>Stress, wellbeing and team sessions. I have run a workshop at Prince Court Medical Centre and spoken at corporate HSE team-building events.</p></div>
+<div class="card"><h3>Schools and universities</h3><p>Fun, hands-on psychology workshops for students. Past sessions include schools in Sibu and Kuching.</p></div>
+<div class="card"><h3>Community groups</h3><p>Talks for families, women's groups and community organisations. Available in English and Tamil.</p></div>
+</div>
+</div>
+<div class="gal" id="gal" tabindex="0" aria-label="Workshop photos">
+<figure><img src="img/hse-talk.jpg" alt="Yuga speaking with a microphone at a corporate team-building event" loading="lazy" style="object-position:center 40%"><figcaption>Workplace wellbeing talk, HSE team building in Miri</figcaption></figure>
+<figure><img src="img/school-workshop.jpg" alt="Yuga presenting Welcome to the World of Psychology to visiting students" loading="lazy"><figcaption>Psychology workshop for visiting school students</figcaption></figure>
+<figure><img src="img/stop-skill.jpg" alt="Yuga demonstrating the STOP skill in front of a presentation screen" loading="lazy" style="object-position:center 45%"><figcaption>Teaching the STOP skill for managing strong emotions</figcaption></figure>
+<figure><img src="img/community-talk.jpg" alt="Yuga in a yellow saree giving a community talk" loading="lazy" style="object-position:center 35%"><figcaption>Community talk</figcaption></figure>
+<figure><img src="img/industry-team.jpg" alt="Yuga presenting to a seated team under an open-air pavilion" loading="lazy" style="object-position:center 52%"><figcaption>Interactive session with an industry team</figcaption></figure>
+<figure><img src="img/auditorium.jpg" alt="Yuga speaking from a podium to a full school auditorium" loading="lazy"><figcaption>School talk to a full auditorium</figcaption></figure>
+</div>
+<div class="galnav" style="padding-bottom:clamp(56px,9vw,96px)"><button type="button" id="prev" aria-label="Previous photo">‹</button><button type="button" id="next" aria-label="Next photo">›</button></div>
+</section>
+
+<section id="resources" class="dark">
+<div class="wrap">
+<p class="kick">Self-help</p>
+<h2 style="margin-bottom:36px">Support between sessions</h2>
+<div class="grid">
+<div class="res"><p class="tag">Pocket handbook</p><h3>Calm Your Mind</h3><p>A short A5 handbook with simple tools for anxious moments. Available in English and in Tamil.</p><a href="https://wa.me/601110803072?text=Hi%20Yuga%2C%20I%20would%20like%20to%20know%20more%20about%20the%20Calm%20Your%20Mind%20handbook.">Ask about a copy on WhatsApp</a></div>
+<div class="res"><p class="tag">Coming soon</p><h3>Teduh app</h3><p>A gentle self-help app for hard moments. Friendly animal guides help you name what you feel and try a calming tool. It is self-help, not therapy.</p><a href="https://wa.me/601110803072?text=Hi%20Yuga%2C%20please%20let%20me%20know%20when%20the%20Teduh%20app%20launches.">Get told at launch on WhatsApp</a></div>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap faq">
+<p class="kick">FAQ</p>
+<h2 style="margin-bottom:28px">Questions people often ask</h2>
+<details><summary>Is online therapy as helpful as meeting in person?<span aria-hidden="true">+</span></summary><p>For many people, yes. Research shows online therapy works well for common concerns like anxiety and stress. It also saves travel time.</p></details>
+<details><summary>Is what I share kept private?<span aria-hidden="true">+</span></summary><p>Yes. Your information is confidential. The only exceptions are explained in the consent form, such as a serious risk to your safety or someone else's.</p></details>
+<details><summary>What do I need for a session?<span aria-hidden="true">+</span></summary><p>A phone or laptop, a stable internet connection and a quiet, private room. Earphones help too.</p></details>
+<details><summary>When do I get my session link?<span aria-hidden="true">+</span></summary><p>Book a time on the calendar. I will send you the payment details on WhatsApp. Pay by bank transfer within 24 hours. Once I see your payment, the Google Meet link comes to your email. If payment does not arrive in time, the slot is released for someone else.</p></details>
+<details><summary>What if I need to cancel?<span aria-hidden="true">+</span></summary><p>Please give at least 24 hours' notice. This lets us move your session to another time.</p></details>
+<details><summary>Can I have sessions in Tamil?<span aria-hidden="true">+</span></summary><p>Yes. Sessions are available in English and Tamil. Just let me know when you book.</p></details>
+<details><summary>Is this a crisis service?<span aria-hidden="true">+</span></summary><p>No. If you are in danger or thinking of harming yourself, call 999 or go to the nearest emergency department. You can also call Talian HEAL at 15555, or Befrienders KL at 03-7627 2929, any time.</p></details>
+</div>
+</section>
+
+<section class="mint" id="book">
+<div class="wrap book">
+<img src="img/logo-full.png" alt="Heal with Yuga logo. Heal, Grow, Thrive." width="426" height="600" loading="lazy">
+<h2>Ready to take the first step?</h2>
+<p style="color:var(--soft);margin-bottom:28px">Pick a time that suits you. I will WhatsApp you the payment details. Pay within 24 hours to confirm, and your Google Meet link follows by email.</p>
+<div class="paths">
+<div class="path"><h3>Book a session</h3><p>Choose a free slot on my booking calendar. New and returning clients book the same way.</p><a class="btn" data-booking href="https://calendar.app.google/7TWaPa1zjSoD8kxPA">Book a session</a></div>
+<div class="path"><h3>Have a question first?</h3><p>Send me a WhatsApp message. No need to share personal details there. We talk about what brings you in during your intake session.</p><a class="btn ghost" href="https://wa.me/601110803072?text=Hi%20Yuga%2C%20I%20have%20a%20question%20before%20I%20book.">Message me on WhatsApp</a></div>
+</div>
+<div class="row">
+<a class="btn ghost" href="https://instagram.com/healwithyuga">Follow @healwithyuga</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<p><b>Heal with Yuga</b> · Yugandre Tamilmaran, Clinical Psychologist · MAHPC (CP) 00896</p>
+<p>© 2026 Heal with Yuga. Online sessions across Malaysia.</p>
+</div>
+</footer>
+
+<a class="btn stick" data-booking href="https://calendar.app.google/7TWaPa1zjSoD8kxPA">Book a session</a>
+
+<script>
+{
+// Google Calendar booking page for all booking buttons.
+const BOOKING_URL='https://calendar.app.google/7TWaPa1zjSoD8kxPA';
+if(BOOKING_URL)document.querySelectorAll('[data-booking]').forEach(a=>a.href=BOOKING_URL);
+const g=document.getElementById('gal');
+const step=d=>{const f=g.querySelector('figure');const w=f?f.getBoundingClientRect().width+16:300;g.scrollBy({left:d*w,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+document.getElementById('prev').addEventListener('click',()=>step(-1));
+document.getElementById('next').addEventListener('click',()=>step(1));
+g.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+}
+</script>
+</body>
+</html>
